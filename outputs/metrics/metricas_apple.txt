@@ -1,0 +1,26 @@
+ANÁLISE DE SENTIMENTOS - APPLE
+
+Total de registros: 2409
+Registros comparáveis: 2337
+
+DISTRIBUIÇÃO DAS PREVISÕES:
+sentimento_previsto
+Positivo    1512
+Negativo     897
+
+ACURÁCIA NA COMPARAÇÃO:
+0.6782
+
+RELATÓRIO DE CLASSIFICAÇÃO:
+              precision    recall  f1-score   support
+
+    Negativo       0.29      0.64      0.40       388
+    Positivo       0.91      0.69      0.78      1949
+
+    accuracy                           0.68      2337
+   macro avg       0.60      0.66      0.59      2337
+weighted avg       0.80      0.68      0.72      2337
+
+MATRIZ DE CONFUSÃO:
+[[ 249  139]
+ [ 613 1336]]

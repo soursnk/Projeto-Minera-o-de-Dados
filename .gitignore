@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/processed/
+data/raw/training.1600000.processed.noemoticon.csv
+data/raw/testdata.manual.2009.06.14.csv
+data/raw/trainingandtestdata.zip

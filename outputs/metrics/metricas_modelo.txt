@@ -1,0 +1,16 @@
+RESULTADOS DO MODELO
+==================================================
+Acurácia: 0.8030
+
+              precision    recall  f1-score   support
+
+    Negativo       0.81      0.80      0.80     20000
+    Positivo       0.80      0.81      0.80     20000
+
+    accuracy                           0.80     40000
+   macro avg       0.80      0.80      0.80     40000
+weighted avg       0.80      0.80      0.80     40000
+
+Matriz de confusão:
+[[15915  4085]
+ [ 3794 16206]]
